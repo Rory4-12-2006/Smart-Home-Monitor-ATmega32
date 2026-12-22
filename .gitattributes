@@ -1,0 +1,6 @@
+* text=auto
+*.atsln text eol=crlf
+*.cproj text eol=crlf
+*.c text eol=crlf
+*.h text eol=crlf
+*.DSN binary
