@@ -15,6 +15,3 @@ void LED_Off(u8 Port, u8 Pin) {
     SetPinValue(Port, Pin, PIN_LOW);
 }
 
-//void LED_Toggle(u8 Port, u8 Pin) {
-   /// TogglePinValue(Port, Pin);
-//}

@@ -24,7 +24,7 @@ void ADC_Init(void);
 /**
  * @brief Read a value from a specific ADC channel.
  * 
- * @param channel ADC channel number (0–7 for ADC0–ADC7).
+ * @param channel ADC channel number (0 to 7 for ADC0 to ADC7).
  * @return u16 10-bit ADC conversion result.
  */
 u16 ADC_ReadChannel(u8 channel);

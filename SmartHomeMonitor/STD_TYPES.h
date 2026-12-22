@@ -29,6 +29,8 @@ typedef double                  f64;
  * Address NULL
  */
 
+#ifndef NULL
 #define NULL ( (void *) 0x00)
+#endif
 
 #endif /* _STD_TYPES_H */

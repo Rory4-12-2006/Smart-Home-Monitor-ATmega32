@@ -1,5 +1,6 @@
 
 #ifndef DIO_INTERFACE_H_
+#define DIO_INTERFACE_H_
 #include "STD_TYPES.h"
 #include "BIT_MATH.h"
 // Direction macros

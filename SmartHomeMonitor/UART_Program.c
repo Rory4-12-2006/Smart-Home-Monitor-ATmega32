@@ -9,7 +9,9 @@
 #include "UART_Private.h"
 #include "UART_Interface.h"
 
-#define F_CPU 8000000UL   // 8 MHz (adjust if using another clock)
+#ifndef F_CPU
+#define F_CPU 8000000UL
+#endif
 
 void USART_Init(u16 UART_BaudRate)
 {
